@@ -1,0 +1,20 @@
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Nested template repo (managed separately)
+Common-Template/
+
+# Android build outputs & signing secrets
+Civilingo-Android/build/
+*.keystore
+*.jks
+*.idsig
+android/local.properties
+local.properties
+
+# Logs & temp files
+*.log
