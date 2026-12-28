@@ -1,0 +1,10 @@
+{
+  "name": "Civilingo — Public Office Document Translator",
+  "short_name": "Civilingo",
+  "description": "Simplifying government procedures and translating public office documents through clear, step-by-step guidance. 100% local & offline-first.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F4C81",
+  "theme_color": "#0F4C81",
+  "orientation": "portrait-primary"
+}
